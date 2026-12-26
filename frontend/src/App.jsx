@@ -11,7 +11,7 @@ function App() {
     status: 'Applied',
   });
 
-  const API_URL = 'http://onrender.com';
+  const API_URL = "http://" + "onrender.com";
 
   const fetchJobs = async () => {
     try {
